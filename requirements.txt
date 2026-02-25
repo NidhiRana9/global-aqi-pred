@@ -2,7 +2,7 @@ streamlit
 pandas
 numpy
 joblib
-plotly
-matplotlib
 scikit-learn
-xgboost
+xgboost==1.7.6
+plotly
+reportlab
